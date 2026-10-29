@@ -4,7 +4,8 @@ public class Apartamento extends Imovel{
     private int numeroAndar;
     private double valorCondominio;
 
-    public Apartamento(int numeroAndar, double valorCondominio) {
+    public Apartamento(String endereco, double areaTotal, double valorBaseAluguel, int numeroAndar, double valorCondominio) {
+        super(endereco, areaTotal, valorBaseAluguel);
         this.numeroAndar = numeroAndar;
         this.valorCondominio = valorCondominio;
     }
@@ -23,5 +24,13 @@ public class Apartamento extends Imovel{
         this.valorCondominio = valorCondominio;
     }
 
+    @Override
+    public double calcularValorTotalLocacao() {
+        return getValorBaseAluguel() + valorCondominio;
+    }
 
+    @Override
+    public String toString() {
+        return "Apartamento";
+    }
 }

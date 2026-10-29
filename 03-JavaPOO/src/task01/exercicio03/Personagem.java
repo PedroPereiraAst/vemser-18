@@ -5,6 +5,12 @@ public class Personagem {
     private int vida;
     private double nivel;
 
+    public Personagem(String nome, int vida, double nivel) {
+        this.nome = nome;
+        this.vida = vida;
+        this.nivel = nivel;
+    }
+
     private int receberDano(int dano){
         int v;
         v = vida - dano;
