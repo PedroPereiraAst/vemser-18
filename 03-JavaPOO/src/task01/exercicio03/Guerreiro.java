@@ -5,6 +5,8 @@ public class Guerreiro extends Personagem{
 
     public Guerreiro(String nome, int vida, double nivel, int armadura) {
         super(nome, vida, nivel);
-        this.armadura = armadura;
+        this.armadura = 5;
     }
+
+
 }

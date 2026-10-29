@@ -11,7 +11,22 @@ public class Personagem {
         this.nivel = nivel;
     }
 
-    private int receberDano(int dano){
+    public String getNome() {
+        return nome;
+    }
+    public int getVida() {
+        return vida;
+    }
+
+    public void setVida(int vida) {
+        this.vida = vida;
+    }
+
+    public double getNivel() {
+        return nivel;
+    }
+
+    public int receberDano(int dano){
         int v;
         v = vida - dano;
         if (v > 0){

@@ -12,15 +12,12 @@ public class Produto {
     public String getNome() {
         return nome;
     }
-
     public void setNome(String nome) {
         this.nome = nome;
     }
-
     public double getPrecoBase() {
         return precoBase;
     }
-
     public void setPreçoBase(double precoBase) {
         this.precoBase = precoBase;
     }

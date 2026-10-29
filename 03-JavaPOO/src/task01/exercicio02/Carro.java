@@ -25,7 +25,7 @@ public class Carro extends Veiculo{
 
     @Override
     public double calcularImposto(){
-        return getPrecoBase() + (getPrecoBase() * 0.45);
+        return getPrecoBase() * 0.45;
     }
 
 
