@@ -1,0 +1,94 @@
+TASK FINAL: DOCKER
+Aluno: Pedro Henrique Oliveira Pereira
+Data: 26/10/2026
+Usuário Docker Hub: pereiraast
+Repositório Docker Hub: https://hub.docker.com/u/pereiraast
+-https://hub.docker.com/repository/docker/pereiraast/getting-started-todo-app/general
+-https://hub.docker.com/repository/docker/pereiraast/minha-app/general
+
+--------------------------------------------------------------------------------
+1. PARTE 2 DO TUTORIAL: STACK MULTI-CONTAINER COM DOCKER COMPOSE
+
+# Clonar repositório da aplicação de exemplo
+git clone https://github.com/docker/getting-started-todo-app.git
+cd getting-started-todo-app
+
+# Subir a stack completa de serviços
+docker compose up --build --detach
+
+# Listar os containers da stack ativos
+docker compose ps
+
+# Testar acesso local:
+# Aplicação To-Do: http://localhost
+# phpMyAdmin: http://db.localhost
+
+--------------------------------------------------------------------------------
+2. PARTE 3 DO TUTORIAL: BUILD E EXECUÇÃO DA IMAGEM DA APLICAÇÃO
+
+# Construir a imagem empacotando frontend e API juntos
+docker build --tag pereiraast/getting-started-todo-app .
+
+# Executar a imagem gerada em container independente
+docker run --detach --name todo --publish 8080:3000 pereiraast/getting-started-todo-app
+
+# Testar acesso em: http://localhost:8080
+
+--------------------------------------------------------------------------------
+3. PARTE 4 DO TUTORIAL & REQUISITO DE ENTREGA: PUBLICAR NO DOCKER HUB
+Imagens: pereiraast/minha-app:1.0 e pereiraast/minha-app:2.0
+
+# Autenticar no Docker Hub via terminal
+docker login -u pereiraast
+
+# --- Versão 1.0 (minha-app:1.0) ---
+# Build da versão 1.0 a partir do diretório com Dockerfile e index.html
+docker build -t minha-app:1.0 .
+
+# Taggear a imagem com o namespace do Docker Hub
+docker tag minha-app:1.0 pereiraast/minha-app:1.0
+
+# Executar container para validação local da v1.0
+docker run -d --name portal-v1 -p 8080:80 minha-app:1.0
+
+# Subir imagem da versão 1.0 para o Docker Hub
+docker push pereiraast/minha-app:1.0
+
+# --- Versão 2.0 (minha-app:2.0) ---
+# Atualização da aplicação (index.html / código-fonte para v2)
+# Repete os passos da primeira Build, apenas alterando o índice de versão
+
+--------------------------------------------------------------------------------
+4. LIMPEZA DOS CONTAINERS DE TESTE
+
+# Parar e remover containers isolados
+docker rm --force todo
+docker rm --force portal-v1
+docker rm --force portal-v2
+
+# Derrubar a stack do compose e remover volumes criados
+docker compose down --volumes
+
+--------------------------------------------------------------------------------
+5. PREPARAÇÃO PARA ENTREGA NO REPOSITÓRIO REMOTO
+
+# Acessar diretório da task final no repositório do curso vemser-18
+cd /c/vemser-18/02-docker/02-task-final
+
+# Validar sintaxe e integridade do manifesto docker-compose.yml
+docker compose -f docker-compose.yml config
+
+# Teste de subida da aplicação final via docker-compose.yml
+docker compose -f docker-compose.yml up -d
+
+# Validar containers ativos
+docker compose ps
+
+# Encerrar stack após validação
+docker compose down
+
+# Versionamento no repositório Git
+git status
+git add .
+git commit -m "feat(docker): finalizar task final com docker-compose, arquivos da app e comandos.txt"
+git push origin develop
