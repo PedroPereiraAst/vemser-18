@@ -1,4 +1,4 @@
-package task01.exercicio4;
+package task01.exercicio04;
 
 public class ContaCorrente extends ContaBancaria {
     private double limite;

@@ -1,4 +1,4 @@
-package task01.exercicio3;
+package task01.exercicio03;
 
 public class Guerreiro extends Personagem{
     private int armadura;

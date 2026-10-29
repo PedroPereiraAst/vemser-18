@@ -1,4 +1,4 @@
-package task01.exercicio4;
+package task01.exercicio04;
 
 public class ContaBancaria {
     private String titular;
