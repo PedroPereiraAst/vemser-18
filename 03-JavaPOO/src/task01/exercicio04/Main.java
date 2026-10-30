@@ -8,7 +8,7 @@ public class Main {
         System.out.println("Conta: " + cc.getNumeroConta());
         System.out.println("Saldo inicial: R$ " + cc.getSaldo() + " | Limite Cheque Especial: R$ " + cc.getLimite());
 
-        System.out.println("Saque comum de R$ 200,00");
+        System.out.println("\nSaque comum de R$ 200,00");
         cc.sacar(200.0);
 
         System.out.println("Saque a descoberto de R$ 450,00");
@@ -26,7 +26,7 @@ public class Main {
         System.out.println("Conta: " + cp.getNumeroConta());
         System.out.println("Saldo inicial: R$ " + cp.getSaldo());
 
-        System.out.println("Saque comum de R$ 300,00");
+        System.out.println("\nSaque comum de R$ 300,00");
         cp.sacar(300.0);
 
         System.out.println("Saque saldo negativo de R$ 800,00");
