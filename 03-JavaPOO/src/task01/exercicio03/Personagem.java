@@ -14,25 +14,26 @@ public class Personagem {
     public String getNome() {
         return nome;
     }
+
     public int getVida() {
         return vida;
     }
 
-    public void setVida(int vida) {
-        this.vida = vida;
-    }
-
-    public double getNivel() {
-        return nivel;
-    }
-
     public int receberDano(int dano){
-        int v;
-        v = vida - dano;
-        if (v > 0){
-            return vida - dano;
-        } else{
-            return vida = 0;
+        if (dano <= 0) {
+            return this.vida;
         }
+        int v = this.vida - dano;
+        if (v > 0){
+            this.vida = v;
+            return this.vida;
+        } else {
+            this.vida = 0;
+            return this.vida;
+        }
+    }
+
+    public int atacar(int dano){
+        return dano;
     }
 }

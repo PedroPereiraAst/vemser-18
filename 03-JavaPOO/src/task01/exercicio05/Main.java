@@ -19,7 +19,7 @@ public class Main {
     }
 
     public static Casa criarCasa(Scanner scan){
-        System.out.println("== CADASTRO CASA ==");
+        System.out.println("--- CADASTRO CASA ---");
         System.out.print("Endereco: ");
         String endereco = scan.nextLine();
 
@@ -40,7 +40,7 @@ public class Main {
     }
 
     public static Apartamento criarApto(Scanner scan){
-        System.out.println("== CADASTRO APARTAMENTO ==");
+        System.out.println("--- CADASTRO APARTAMENTO ---");
         System.out.print("Endereco: ");
         String endereco = scan.nextLine();
 
