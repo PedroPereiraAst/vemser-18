@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Compare os planos Essencial 60+, Cuidado Contínuo e Família & Acompanhante e consulte os prazos de carência da VidaClara Saúde."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Planos | VidaClara Saúde</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">
+      Pular para o conteúdo principal
+    </a>
+
+    <header class="site-header">
+      <div class="container header-principal">
+        <a href="./index.html" class="logo">
+          <img
+            src="./img/logo.svg"
+            alt="VidaClara Saúde - Página inicial"
+            width="220"
+            height="44"
+          />
+        </a>
+
+        <nav aria-label="Navegação principal">
+          <ul class="nav-lista">
+            <li>
+              <a href="./index.html">Início</a>
+            </li>
+            <li>
+              <a href="./planos.html" aria-current="page">Planos</a>
+            </li>
+            <li>
+              <a href="./contato.html">Contato</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="barra-acessibilidade">
+          <button
+            type="button"
+            id="btn-aumentar-fonte"
+            aria-label="Aumentar tamanho da fonte"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-diminuir-fonte"
+            aria-label="Diminuir tamanho da fonte"
+          >
+            A-
+          </button>
+          <button
+            type="button"
+            id="btn-alto-contraste"
+            aria-pressed="false"
+          >
+            Alto contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="container">
+      <section aria-labelledby="titulo-planos">
+        <h1 id="titulo-planos">Planos e Coberturas</h1>
+        <p>
+          Compare nossas modalidades focadas em longevidade e confira os prazos
+          de carência antes de solicitar sua cotação.
+        </p>
+      </section>
+
+      <section class="secao" aria-labelledby="titulo-modalidades">
+        <h2 id="titulo-modalidades">Modalidades disponíveis</h2>
+        <div class="cards-grid">
+          <article class="card plano-card">
+            <h3>Essencial 60+</h3>
+            <p class="plano-preco"><strong>R$ 289</strong>/mês</p>
+            <p>Consultas de rotina, exames preventivos e telemedicina 24h.</p>
+            <ul class="plano-lista">
+              <li>Médico de família e especialistas</li>
+              <li>Exames laboratoriais e de imagem</li>
+              <li>Telemedicina 24 horas</li>
+            </ul>
+            <a href="./contato.html?plano=essencial" class="btn btn-primario">
+              Cotar Essencial 60+
+            </a>
+          </article>
+
+          <article class="card plano-card">
+            <h3>Cuidado Contínuo</h3>
+            <p class="plano-preco"><strong>R$ 419</strong>/mês</p>
+            <p>Geriatria, fisioterapia, internação e acompanhamento completo.</p>
+            <ul class="plano-lista">
+              <li>Tudo do Essencial 60+</li>
+              <li>Fisioterapia e nutrição</li>
+              <li>Internação em apartamento</li>
+            </ul>
+            <a href="./contato.html?plano=continuo" class="btn btn-primario">
+              Cotar Cuidado Contínuo
+            </a>
+          </article>
+
+          <article class="card plano-card">
+            <h3>Família &amp; Acompanhante</h3>
+            <p class="plano-preco"><strong>R$ 589</strong>/mês</p>
+            <p>Proteção para o titular e até dois familiares ou cuidadores.</p>
+            <ul class="plano-lista">
+              <li>Inclusão de cônjuge ou cuidadores</li>
+              <li>Agenda compartilhada de exames</li>
+              <li>Atendimento telefônico prioritário</li>
+            </ul>
+            <a href="./contato.html?plano=familia" class="btn btn-primario">
+              Cotar Família
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao" aria-labelledby="titulo-carencias">
+        <h2 id="titulo-carencias">Prazos de carência</h2>
+        <div class="tabela-wrapper">
+          <table class="tabela-carencias">
+            <caption>
+              Prazos máximos de carência por procedimento na VidaClara Saúde
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Procedimento</th>
+                <th scope="col">Carência</th>
+                <th scope="col">Modalidades</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Urgência e emergência</th>
+                <td>24 horas</td>
+                <td>Todas as modalidades</td>
+              </tr>
+              <tr>
+                <th scope="row">Consultas e exames simples</th>
+                <td>30 dias</td>
+                <td>Todas as modalidades</td>
+              </tr>
+              <tr>
+                <th scope="row">Fisioterapia e exames complexos</th>
+                <td>90 dias</td>
+                <td>Cuidado Contínuo e Família</td>
+              </tr>
+              <tr>
+                <th scope="row">Internações e cirurgias</th>
+                <td>180 dias</td>
+                <td>Todas as modalidades</td>
+              </tr>
+              <tr>
+                <th scope="row">Doenças preexistentes (CPT)</th>
+                <td>24 meses</td>
+                <td>Conforme declaração de saúde</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-conteudo">
+        <p>
+          <strong>VidaClara Saúde</strong> - Registro ANS nº 000000 | Emergência
+          24h: <a href="tel:08007702400">0800 770 2400</a> | SAC:
+          <a href="tel:08007701000">0800 770 1000</a> | Ouvidoria:
+          <a href="mailto:ouvidoria@vidaclara.com.br">
+            ouvidoria@vidaclara.com.br
+          </a>
+        </p>
+        <small>
+          &copy; <span id="ano-atual">2026</span> VidaClara Saúde. Todos os
+          direitos reservados.
+        </small>
+      </div>
+    </footer>
+
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>

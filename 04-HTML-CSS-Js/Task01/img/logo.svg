@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" width="220" height="44">
+  <rect x="0" y="4" width="36" height="36" rx="8" fill="#0B4F6C"/>
+  <rect x="14" y="11" width="8" height="22" rx="2" fill="#FFFFFF"/>
+  <rect x="7" y="18" width="22" height="8" rx="2" fill="#FFFFFF"/>
+  <circle cx="29" cy="11" r="3" fill="#34D399"/>
+  <text x="46" y="27" fill="#0B4F6C" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700">VidaClara</text>
+  <text x="47" y="39" fill="#0E6245" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">SAÚDE 60+</text>
+</svg>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="VidaClara Saúde - Plano de saúde acessível focado em cuidado 60+ e atendimento 24h."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Início | VidaClara Saúde</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">
+      Pular para o conteúdo principal
+    </a>
+
+    <header class="site-header">
+      <div class="container header-principal">
+        <a href="./index.html" class="logo">
+          <img
+            src="./img/logo.svg"
+            alt="VidaClara Saúde - Página inicial"
+            width="220"
+            height="44"
+          />
+        </a>
+
+        <nav aria-label="Navegação principal">
+          <ul class="nav-lista">
+            <li>
+              <a href="./index.html" aria-current="page">Início</a>
+            </li>
+            <li>
+              <a href="./planos.html">Planos</a>
+            </li>
+            <li>
+              <a href="./contato.html">Contato</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="barra-acessibilidade">
+          <button
+            type="button"
+            id="btn-aumentar-fonte"
+            aria-label="Aumentar tamanho da fonte"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-diminuir-fonte"
+            aria-label="Diminuir tamanho da fonte"
+          >
+            A-
+          </button>
+          <button type="button" id="btn-alto-contraste" aria-pressed="false">
+            Alto contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="container">
+      <section class="card hero-card" aria-labelledby="titulo-principal">
+        <h1 id="titulo-principal">
+          Cuidando da sua saúde e longevidade com clareza
+        </h1>
+        <p>
+          Na VidaClara Saúde você encontra planos focados em cuidado 60+,
+          atendimento sem burocracia e cobertura transparente.
+        </p>
+
+        <figure class="destaque-imagem">
+          <img
+            id="imagem-banner"
+            src="./img/banner-atendimento.jpg"
+            alt="Médica conversando com paciente idoso em consultório"
+            width="1344"
+            height="756"
+          />
+          <figcaption>
+            Consultas presenciais e telemedicina pensadas para todas as fases da
+            vida.
+          </figcaption>
+        </figure>
+
+        <div class="acoes">
+          <button
+            type="button"
+            id="btn-filtro-imagem"
+            class="btn btn-secundario"
+            aria-pressed="false"
+          >
+            Alternar filtro da imagem
+          </button>
+          <a href="./planos.html" class="btn btn-primario">
+            Conheça nossos planos
+          </a>
+        </div>
+      </section>
+
+      <section class="secao" aria-labelledby="titulo-diferenciais">
+        <h2 id="titulo-diferenciais">Nossos diferenciais</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Médico de família</h3>
+            <p>
+              Acompanhamento contínuo com um profissional que conhece seu
+              histórico.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Telemedicina 24h</h3>
+            <p>
+              Pronto atendimento rápido por telefone ou vídeo, sem complicação.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Atendimento acessível</h3>
+            <p>
+              Suporte em Libras, canais diretos e contratos simples e diretos.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="secao card painel-emergencia"
+        aria-labelledby="titulo-emergencia"
+      >
+        <h2 id="titulo-emergencia">Atendimento de urgência 24h</h2>
+        <p>
+          Em caso de emergência médica, ligue gratuitamente para nossa central a
+          qualquer hora.
+        </p>
+        <div class="acoes">
+          <a href="tel:08007702400" class="btn btn-alerta">
+            Emergência 24h: 0800 770 2400
+          </a>
+          <a href="./contato.html" class="btn btn-secundario">
+            Falar com o atendimento
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-conteudo">
+        <p>
+          <strong>VidaClara Saúde</strong> - Registro ANS nº 000000 | Emergência
+          24h: <a href="tel:08007702400">0800 770 2400</a> | SAC:
+          <a href="tel:08007701000">0800 770 1000</a> | Ouvidoria:
+          <a href="mailto:ouvidoria@vidaclara.com.br">
+            ouvidoria@vidaclara.com.br
+          </a>
+        </p>
+        <small>
+          &copy; <span id="ano-atual">2026</span> VidaClara Saúde. Todos os
+          direitos reservados.
+        </small>
+      </div>
+    </footer>
+
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>
