@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Solicite uma cotação ou fale com o atendimento da VidaClara Saúde."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Contato | VidaClara Saúde</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">
+      Pular para o conteúdo principal
+    </a>
+
+    <header class="site-header">
+      <div class="container header-principal">
+        <a href="./index.html" class="logo">
+          <img
+            src="./img/logo.svg"
+            alt="VidaClara Saúde - Página inicial"
+            width="220"
+            height="44"
+          />
+        </a>
+
+        <nav aria-label="Navegação principal">
+          <ul class="nav-lista">
+            <li>
+              <a href="./index.html">Início</a>
+            </li>
+            <li>
+              <a href="./planos.html">Planos</a>
+            </li>
+            <li>
+              <a href="./contato.html" aria-current="page">Contato</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="barra-acessibilidade">
+          <button
+            type="button"
+            id="btn-aumentar-fonte"
+            aria-label="Aumentar tamanho da fonte"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-diminuir-fonte"
+            aria-label="Diminuir tamanho da fonte"
+          >
+            A-
+          </button>
+          <button
+            type="button"
+            id="btn-alto-contraste"
+            aria-pressed="false"
+          >
+            Alto contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal" class="container">
+      <section aria-labelledby="titulo-contato">
+        <h1 id="titulo-contato">Cotação e Atendimento</h1>
+        <p>
+          Preencha os dados abaixo para receber uma proposta ou tirar dúvidas
+          com nossa equipe. Campos com * são obrigatórios.
+        </p>
+      </section>
+
+      <section class="secao">
+        <form
+          id="form-contato"
+          class="card form-card"
+          aria-labelledby="titulo-form"
+        >
+          <h2 id="titulo-form">Dados para contato</h2>
+
+          <div class="campo">
+            <label for="nome">Nome completo *</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              autocomplete="name"
+              minlength="3"
+              required
+              aria-required="true"
+              aria-describedby="dica-nome"
+            />
+            <small id="dica-nome" class="campo-dica">
+              Mínimo de 3 caracteres.
+            </small>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              inputmode="email"
+              required
+              aria-required="true"
+              aria-describedby="dica-email"
+            />
+            <small id="dica-email" class="campo-dica">
+              Enviaremos o resumo da cotação para este endereço.
+            </small>
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone com DDD *</label>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              autocomplete="tel"
+              inputmode="tel"
+              pattern="[0-9()\s\-+]{10,16}"
+              placeholder="(11) 99999-9999"
+              required
+              aria-required="true"
+              aria-describedby="dica-telefone"
+            />
+            <small id="dica-telefone" class="campo-dica">
+              Digite apenas números ou no formato (11) 99999-9999.
+            </small>
+          </div>
+
+          <fieldset class="grupo-opcoes">
+            <legend>Modalidade de interesse *</legend>
+            <div class="opcoes-lista">
+              <label class="opcao-item" for="plano-essencial">
+                <input
+                  type="radio"
+                  id="plano-essencial"
+                  name="modalidade"
+                  value="essencial"
+                  required
+                />
+                <span>Essencial 60+</span>
+              </label>
+
+              <label class="opcao-item" for="plano-continuo">
+                <input
+                  type="radio"
+                  id="plano-continuo"
+                  name="modalidade"
+                  value="continuo"
+                />
+                <span>Cuidado Contínuo</span>
+              </label>
+
+              <label class="opcao-item" for="plano-familia">
+                <input
+                  type="radio"
+                  id="plano-familia"
+                  name="modalidade"
+                  value="familia"
+                />
+                <span>Família &amp; Acompanhante</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="tipo-atendimento">Tipo de atendimento *</label>
+            <select
+              id="tipo-atendimento"
+              name="tipo-atendimento"
+              required
+              aria-required="true"
+            >
+              <option value="">Selecione uma opção</option>
+              <option value="cotacao">Nova cotação de plano</option>
+              <option value="segunda-via">Segunda via de boleto</option>
+              <option value="autorizacao">Autorização de exame</option>
+              <option value="ouvidoria">Dúvida ou ouvidoria</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Observações</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="4"
+              aria-describedby="dica-mensagem"
+            ></textarea>
+            <small id="dica-mensagem" class="campo-dica">
+              Opcional: informe melhor horário para retorno.
+            </small>
+          </div>
+
+          <p
+            id="mensagem-form"
+            class="mensagem-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+          <button type="submit" class="btn btn-primario">
+            Enviar solicitação
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-conteudo">
+        <p>
+          <strong>VidaClara Saúde</strong> - Registro ANS nº 000000 | Emergência
+          24h: <a href="tel:08007702400">0800 770 2400</a> | SAC:
+          <a href="tel:08007701000">0800 770 1000</a> | Ouvidoria:
+          <a href="mailto:ouvidoria@vidaclara.com.br">
+            ouvidoria@vidaclara.com.br
+          </a>
+        </p>
+        <small>
+          &copy; <span id="ano-atual">2026</span> VidaClara Saúde. Todos os
+          direitos reservados.
+        </small>
+      </div>
+    </footer>
+
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>
